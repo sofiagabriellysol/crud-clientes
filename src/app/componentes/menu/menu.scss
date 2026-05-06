@@ -1,0 +1,44 @@
+.menu{
+    width: 230px;
+    height: 100vh;
+    background-color: rgb(173, 240, 240);
+    display: block;
+    float: left;
+    padding: 10px 0px;
+    box-shadow: 4px 0px 10px 4px #389c94;
+    margin-right: 16px;
+
+    ul{padding: 0px;}
+}
+
+.txtLogo{
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 4px;
+}
+
+li{
+    font-size: 14px;
+    font-weight: bold;
+    color: rgb(21, 36, 49);
+    padding: 14px 24px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    transition: 0.3s linear all;
+
+    &:hover{
+        background: #70a7a1;
+        cursor: pointer;
+        color: aliceblue;
+    }
+}
+
+.logout{
+    position: absolute;
+    bottom: 0;
+    width: 230px;
+
+
+}

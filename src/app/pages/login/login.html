@@ -1,0 +1,26 @@
+<!-- 3- configurar a interface de login + css: login.html + login.scss -->
+
+<!-- criar uma div para desabilitar imagem em MOBILE -->
+ <!-- para interfaces menores, display=none -->
+  <!-- para interfaces maiores, display exibe e bloqueia -->
+ <div class="area-login-backgroud d-none d-md-block"></div>
+
+ <!-- div para a area de login -->
+  <div class="area-form">
+    <form action="">
+        <!-- titulo do form -->
+        <h1 class="titulo">CRUD DE CLIENTES</h1>
+        <!-- subtitulo do form -->
+        <h2 class="subtitulo">gestao de clientes</h2>
+        <input [(ngModel)]="userName" [ngModelOptions]="{standalone: true}" class="input-form" type="text" placeholder="digite seu nome">
+        <div class="btn-area">
+          <app-button  txtButton="ACESSAR" (click)="login()"></app-button>
+        </div>
+    </form>
+
+    <p class="footer">© 2026 - Desenvolvido por Sofia SA -Todos os direitos reservados</p>
+
+  </div>
+
+
+  

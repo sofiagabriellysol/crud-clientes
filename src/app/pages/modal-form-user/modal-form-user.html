@@ -1,0 +1,97 @@
+<div class="container">
+    <h1 class="titulo">cadastro de clientes</h1>
+    <h2 class="subtitulo">Preencha o formulario com os dados do cliente</h2>
+
+    <!-- form para area de formulario com inputs -->
+    <form class="row" [formGroup]="formUser">
+        <div class="col-12">
+            <!-- inserir os inputs do @angular -->
+            <!-- angular material -->
+             <!-- cpf -->
+            <mat-form-field class="example-full-width">
+                <mat-label>cpf</mat-label>
+                <input class="input" type="text" matInput formUser="cpf" placeholder="000.000.000-00">
+                @if (formUser.controls['cpf'].valid) {
+                <mat-error>cpf valido</mat-error>
+                }
+            </mat-form-field>
+             <!-- nome -->
+            <mat-form-field class="example-full-width">
+                <mat-label>nome</mat-label>
+                <input class="input" type="text" matInput formUser="name" placeholder="nome do cliente">
+                @if (formUser.controls['name'].valid) {
+                <mat-error>digite um nome valido</mat-error>
+                }
+            </mat-form-field>
+            <!--Email  -->
+            <mat-form-field class="example-full-width">
+                <mat-label>E-mail</mat-label>
+                <input class="input" type="email" matInput formUser="email" placeholder="email@">
+                @if (formUser.controls['email'].valid) {
+                <mat-error>digite um email valido</mat-error>
+                }
+            </mat-form-field>
+            <!-- fone -->
+            <mat-form-field class="example-full-width">
+                <mat-label>fone</mat-label>
+                <input class="input" type="text" matInput formUser="fone" placeholder="telefone">
+                @if (formUser.controls['fone'].valid) {
+                <mat-error>digite um telefone valido</mat-error>
+                }
+            </mat-form-field>
+            <!-- cep -->
+            <mat-form-field class="example-full-width">
+                <mat-label>cep</mat-label>
+                <input class="input" type="text" matInput formUser="cep" placeholder="cep">
+                @if (formUser.controls['cep'].valid) {
+                <mat-error>digite um cep valido</mat-error>
+                }
+            </mat-form-field>
+            <!-- rua -->
+            <mat-form-field class="example-full-width">
+                <mat-label>rua</mat-label>
+                <input class="input" type="text" matInput formUser="rua" placeholder="rua">
+                @if (formUser.controls['rua'].valid) {
+                <mat-error>digite o nome da rua valido</mat-error>
+                }
+            </mat-form-field>
+            <!-- num -->
+            <mat-form-field class="example-full-width">
+                <mat-label>num</mat-label>
+                <input class="input" type="text" matInput formUser="num" placeholder="numero">
+                @if (formUser.controls['num'].valid) {
+                <mat-error>digite o numero residencial valido</mat-error>
+                }
+            </mat-form-field>
+            <!-- compl -->
+            <mat-form-field class="example-full-width">
+                <mat-label>compl</mat-label>
+                <input class="input" type="text" matInput formUser="compl" placeholder="compl">
+                @if (formUser.controls['compl'].valid) {
+                <mat-error>digite o compl valido</mat-error>
+                }
+            </mat-form-field>
+            <!-- bairro -->
+            <mat-form-field class="example-full-width">
+                <mat-label>bairro</mat-label>
+                <input class="input" type="text" matInput formUser="bairro" placeholder="bairro">
+                @if (formUser.controls['bairro'].valid) {
+                <mat-error>digite um bairro valido</mat-error>
+                }
+            </mat-form-field>
+            <!-- cidade -->
+            <mat-form-field class="example-full-width">
+                <mat-label>cidade</mat-label>
+                <input class="input" type="text" matInput formUser="cidade" placeholder="cidade">
+                @if (formUser.controls['cidade'].valid) {
+                <mat-error>digite uma cidade valida    </mat-error>
+                }
+            </mat-form-field>
+
+
+
+        </div>
+
+    </form>
+
+</div>

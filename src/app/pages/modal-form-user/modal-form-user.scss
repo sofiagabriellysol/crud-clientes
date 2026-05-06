@@ -1,0 +1,45 @@
+.titulo{
+    color: rgb(84, 109, 153);
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.subtitulo{
+    font-size: 18px;
+    color: rgb(102, 99, 99);
+    text-align: center;
+}
+
+.container{
+    background: #c3d3d2;
+}
+
+
+.input{
+   background-color: rgb(203, 247, 255);
+   border-radius: 7px;
+   border-color: #c3d3d2;
+   outline: none;
+   border: 1px solid #9faaa9;
+   cursor: pointer;
+   color: #576665;
+   padding: 5px;
+   
+   &:hover{
+    background-color: #7ea1a7;
+   }
+}
+
+input:hover::placeholder{
+    background-color: #7ea1a7;
+    color: #edfaf9;
+
+}
+
+.col-12{
+    text-align: center;
+    background: #c3d3d2;
+
+}

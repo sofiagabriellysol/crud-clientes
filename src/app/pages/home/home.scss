@@ -1,0 +1,66 @@
+.cardSuperior{
+    background:  rgb(241, 252, 252);
+    padding: 10px ;
+    border-radius: 10px;
+    // sombra numero positivo para direita e para baixo/ numero negativo sombra para cima e para esquerda
+    box-shadow: 0px 0px 3px 1px #8accd8;
+
+}
+
+.titulo{
+    font-size: 26px;
+    font-weight: 500;
+    padding: 0;
+    margin: 0 !important;
+    color: rgb(17, 76, 78);
+
+}
+
+.subtitulo{
+    font-size: 18px;
+    font-weight: 300;
+    margin: 0;
+    padding: 15px;
+    color: rgb(41, 105, 105);
+    span {font-weight: 500; color:  rgb(46, 119, 119);}
+}
+
+.card-info{
+    background:  rgb(241, 252, 252);
+    padding: 10px ;
+    border-radius: 10px;
+    // sombra numero positivo para direita e para baixo/ numero negativo sombra para cima e para esquerda
+    box-shadow: 0px 0px 3px 1px #8accd8;
+
+}
+
+.texto-card{
+    font-size: 16px;
+    font-weight: 500;
+    color: #268596;
+    margin-bottom: 15px;
+
+}
+
+.numero-card{
+    font-size: 11px;
+    font-weight: bold;
+    color: #68b2be;
+    margin-bottom: 15px;
+}
+
+.destaque-card{
+    font-size: 13px;
+    font-weight: 500;
+    color: #518188;
+    margin-bottom: 0;
+}
+
+.info-spinner{
+    font-size: 13px;
+    font-weight: 500;
+    color: #518188;
+    margin-bottom: 0;
+    text-align: center;
+    position: relative;
+}
